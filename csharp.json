@@ -1,0 +1,21 @@
+{
+  // Each snippet must have a name and body, but the prefix and description are optional.
+  // The prefix is used to trigger the snippet, but when omitted then the name is used.
+  // Use placeholders like $1, $2 or ${1:defaultValue} to define tab stops.
+  // The $0 determines the final cursor position.
+  // Placeholders with the same value are linked.
+  "Create Class": {
+    "prefix": "newclass",
+    "body": [
+      "using System;",
+      "",
+      "namespace ${1:App}.${2:Folder};",
+      "",
+      "public class ${3:ClassName}",
+      "{",
+      "    $0",
+      "}"
+    ],
+    "description": "Creates a new class"
+  }
+}
