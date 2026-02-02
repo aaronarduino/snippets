@@ -12,8 +12,7 @@
       "namespace ${1:App}.${2:Folder};",
       "",
       "public class ${3:ClassName}",
-      "{",
-      "    $0",
+      "{$0",
       "}"
     ],
     "description": "Creates a new class"
